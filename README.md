@@ -12,7 +12,6 @@ Sunt student la Informatică, UPG Ploiesti și sunt pasionat de programare, cybe
 ---
 
 ## 📄 CV
-📌 (poți adăuga un link către CV-ul tău PDF)
 [Descarcă CV-ul meu](link-cv)
 
 ---
@@ -30,13 +29,11 @@ Sunt student la Informatică, UPG Ploiesti și sunt pasionat de programare, cybe
 🔹 [Nume Proiect 2](link) – scurtă descriere  
 🔹 [Nume Proiect 3](link) – scurtă descriere  
 
-*(aici vei pune proiectele tale din facultate sau personale)*
 
 ---
 
 ## 🔗 Linkuri utile
 - 💼 LinkedIn: www.linkedin.com/in/acm-undefined-588b92413
-- 💻 GitHub: (link profil)
 - 📧 Email: andyit893@gmail.com
 
 ---
